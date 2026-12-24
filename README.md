@@ -25,7 +25,7 @@ I'm Derek, a software developer and machine learning researcher in management sc
   </td>
   </table>
 
-I Joined Github **9** years ago. Since then I pushed **36464** commits, opened **261** issues, received **25308** stars across **114** personal projects and contributed to **22** public repositories.
+I Joined Github **9** years ago. Since then I pushed **37133** commits, opened **263** issues, received **25307** stars across **114** personal projects and contributed to **22** public repositories.
 
 
 - 👥 Core team member at [@alan-turing-institute](https://github.com/alan-turing-institute)
